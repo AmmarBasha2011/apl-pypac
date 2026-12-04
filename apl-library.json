@@ -1,0 +1,20 @@
+{
+  "name": "pypac",
+  "package": "PyPAC",
+  "version": "1.0.0",
+  "title": "مكتبة pypac — مكتبة pypac للغة APL للغة APL",
+  "description": "مكتبة pypac للغة APL. كلمات عربية للغة APL تلف حزمة pypac.",
+  "entry": "pypac_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyPAC"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pypac"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pypac"
+}
